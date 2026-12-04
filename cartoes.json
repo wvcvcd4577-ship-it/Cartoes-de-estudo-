@@ -1,0 +1,196 @@
+{
+  "titulo": "Cartões de Estudo - Características Físicas e Tipos de Transmissão de Dados",
+  "curso": "Curso Profissional de Técnico de Eletrónica, Automação e Computadores",
+  "ufcd": "UFCD 8127: Redes – Comunicação de dados",
+  "grupo": "[Inserir Nomes dos Alunos]",
+  "cartoes": [
+    {
+      "id": 1,
+      "frente": {
+        "titulo": "Amplitude",
+        "texto": "O que representa a amplitude de um sinal?",
+        "imagem": "imagine_images/a2fcfddd-b4cf-47a4-9fbc-c95fe1f1d386.jpg",
+        "ilustrado": true
+      },
+      "verso": {
+        "titulo": "Amplitude",
+        "texto": "É a medida da intensidade ou da altura máxima da onda em relação ao seu valor médio. Determina a potência do sinal."
+      }
+    },
+    {
+      "id": 2,
+      "frente": {
+        "titulo": "Frequência",
+        "texto": "Qual é a definição de frequência de um sinal?",
+        "imagem": "imagine_images/ca2dbbc4-197b-4a92-80e9-b58734304b99.jpg",
+        "ilustrado": true
+      },
+      "verso": {
+        "titulo": "Frequência",
+        "texto": "Número de ciclos completos que um sinal completa por segundo. A unidade é o Hertz (Hz). Período (T) = 1/f."
+      }
+    },
+    {
+      "id": 3,
+      "frente": {
+        "titulo": "Fase",
+        "texto": "O que representa a fase de um sinal periódico?",
+        "imagem": "imagine_images/0ce96a5c-83cb-43e5-966b-d3ffd01d6759.jpg",
+        "ilustrado": true
+      },
+      "verso": {
+        "titulo": "Fase",
+        "texto": "A posição relativa de um ponto da onda em relação a um ponto de referência (geralmente o início do ciclo). Medida em graus ou radianos."
+      }
+    },
+    {
+      "id": 4,
+      "frente": {
+        "titulo": "Atenuação",
+        "texto": "O que acontece ao sinal na imagem?",
+        "imagem": "imagine_images/3ba9925b-deca-4761-a451-fcec7547f86d.jpg",
+        "ilustrado": true
+      },
+      "verso": {
+        "titulo": "Atenuação",
+        "texto": "Perda gradual da potência (amplitude) do sinal à medida que se propaga pelo meio de transmissão. Depende da distância e do tipo de meio."
+      }
+    },
+    {
+      "id": 5,
+      "frente": {
+        "titulo": "Distorção",
+        "texto": "Qual é a diferença entre as duas ondas?",
+        "imagem": "imagine_images/80a4cee3-6dd5-43bd-bad3-efc3a2a7f9f6.jpg",
+        "ilustrado": true
+      },
+      "verso": {
+        "titulo": "Distorção",
+        "texto": "Alteração da forma original do sinal devido às características do canal de transmissão. Pode causar erros na receção dos dados."
+      }
+    },
+    {
+      "id": 6,
+      "frente": {
+        "titulo": "Simplex",
+        "texto": "Tipo de transmissão em que a comunicação ocorre apenas num sentido.",
+        "ilustrado": false
+      },
+      "verso": {
+        "titulo": "Simplex",
+        "texto": "Comunicação unidirecional. Os dados circulam apenas do emissor para o recetor. Exemplos: rádio, televisão, teclado → computador."
+      }
+    },
+    {
+      "id": 7,
+      "frente": {
+        "titulo": "Half-duplex",
+        "texto": "Comunicação nos dois sentidos, mas não em simultâneo.",
+        "ilustrado": false
+      },
+      "verso": {
+        "titulo": "Half-duplex",
+        "texto": "Os dois extremos podem transmitir e receber, mas apenas um de cada vez. Exemplo clássico: walkie-talkie."
+      }
+    },
+    {
+      "id": 8,
+      "frente": {
+        "titulo": "Full-duplex",
+        "texto": "Que tipo de transmissão está representada?",
+        "imagem": "imagine_images/3da3bfc8-a46e-4db3-b99a-2dfc83805a7d.jpg",
+        "ilustrado": true
+      },
+      "verso": {
+        "titulo": "Full-duplex",
+        "texto": "Comunicação bidirecional simultânea. Ambos os extremos podem transmitir e receber ao mesmo tempo. Exemplo: telefone ou Ethernet com switch."
+      }
+    },
+    {
+      "id": 9,
+      "frente": {
+        "titulo": "TDM",
+        "texto": "O que é a Multiplexação por Divisão de Tempo?",
+        "imagem": "imagine_images/e1fbb4f0-b353-4a1b-96fb-dc7fdb6c3523.jpg",
+        "ilustrado": true
+      },
+      "verso": {
+        "titulo": "TDM",
+        "texto": "Multiplexação por Divisão de Tempo. Vários sinais partilham o mesmo canal em intervalos de tempo diferentes e não sobrepostos. Muito usada em sinais digitais."
+      }
+    },
+    {
+      "id": 10,
+      "frente": {
+        "titulo": "FDM",
+        "texto": "Como funciona a Multiplexação por Divisão de Frequência?",
+        "imagem": "imagine_images/4f9c2c3c-3610-4f55-b8e4-4e56bd7e1969.jpg",
+        "ilustrado": true
+      },
+      "verso": {
+        "titulo": "FDM",
+        "texto": "Multiplexação por Divisão de Frequência. Vários sinais são transmitidos simultaneamente em bandas de frequência diferentes (não sobrepostas) no mesmo meio."
+      }
+    },
+    {
+      "id": 11,
+      "frente": {
+        "titulo": "Modulação",
+        "texto": "O que é a modulação de um sinal?",
+        "ilustrado": false
+      },
+      "verso": {
+        "titulo": "Modulação",
+        "texto": "Processo de variar uma ou mais características de uma onda portadora (amplitude, frequência ou fase) de acordo com o sinal de informação a transmitir."
+      }
+    },
+    {
+      "id": 12,
+      "frente": {
+        "titulo": "Taxa de Transferência",
+        "texto": "O que é o bitrate ou taxa de transmissão?",
+        "ilustrado": false
+      },
+      "verso": {
+        "titulo": "Taxa de Transferência",
+        "texto": "Número de bits transmitidos por unidade de tempo, geralmente expresso em bits por segundo (bps). Também chamada de taxa de transmissão ou throughput."
+      }
+    },
+    {
+      "id": 13,
+      "frente": {
+        "titulo": "Largura de Banda",
+        "texto": "Define largura de banda de um canal de comunicação.",
+        "ilustrado": false
+      },
+      "verso": {
+        "titulo": "Largura de Banda",
+        "texto": "Intervalo de frequências (em Hz) que o canal consegue transmitir sem distorção excessiva. Influencia diretamente a capacidade máxima de transmissão de dados."
+      }
+    },
+    {
+      "id": 14,
+      "frente": {
+        "titulo": "Interferência",
+        "texto": "O que é a interferência num sinal de comunicação?",
+        "ilustrado": false
+      },
+      "verso": {
+        "titulo": "Interferência",
+        "texto": "Perturbação causada por sinais externos indesejados que se sobrepõem ao sinal útil. Pode provocar erros na receção dos dados."
+      }
+    },
+    {
+      "id": 15,
+      "frente": {
+        "titulo": "Codificação Manchester",
+        "texto": "Característica principal da codificação Manchester.",
+        "ilustrado": false
+      },
+      "verso": {
+        "titulo": "Codificação Manchester",
+        "texto": "Codificação de linha em que cada bit tem uma transição no meio do período do bit. Facilita a sincronização entre emissor e recetor. O 0 e o 1 são representados por transições opostas."
+      }
+    }
+  ]
+}
